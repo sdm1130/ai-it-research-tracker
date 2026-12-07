@@ -1,7 +1,7 @@
 {
   "_readme": "Canonical living catalog of 'opportunities'. Schema documented alongside; see AGENT_PROMPT.md and rubric.md. This local file mirrors what is embedded in the published Artifact. Each opportunity has both 'shortSummary' (~2 plain sentences, always shown on the card) and 'summary' (multi-paragraph analyst-memo text, shown on click-to-expand) — keep both in sync when an opportunity's evidence changes.",
   "generatedBy": "weekly research update (scheduled run)",
-  "lastRunDate": "2026-11-30",
+  "lastRunDate": "2026-12-07",
   "opportunities": [
     {
       "id": "agentic-ai-governance-outpaces-readiness",
@@ -224,7 +224,7 @@
       "previousEvidenceScore": 5,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Large Enterprise",
       "newestEvidenceDate": "2026-11-16",
       "stale": false,
@@ -715,7 +715,7 @@
       "previousEvidenceScore": 5,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-09-29",
       "stale": false,
@@ -901,7 +901,7 @@
           "peerReviewed": null
         }
       ],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-08-27",
       "stale": false,
@@ -1297,7 +1297,7 @@
           "contradicts": "A causally-identified RCT finding the productivity-gain premise itself does not hold in a skill-acquisition setting — a more fundamental disconfirmation than the downstream attenuation this opportunity documents, though on a different population (novices learning a new library) than NBER's experienced-developer production data. Reliability 3 (preprint ceiling) clears the ≥3 threshold; contradicting strength (4) is below the supporting trail's (5), so this applies a -1 downgrade per rubric 4e."
         }
       ],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-07-01",
       "stale": false,
@@ -1539,7 +1539,7 @@
       "previousEvidenceScore": 5,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-10-26",
       "stale": false,
@@ -1788,7 +1788,7 @@
       "previousEvidenceScore": 4,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Large Enterprise",
       "newestEvidenceDate": "2026-09-29",
       "stale": false,
@@ -2117,7 +2117,7 @@
           "contradicts": "Directly tests the same population and type of claim this opportunity's lead evidence rests on (WEF/PwC's 7.1% unemployment figure for 22-27 year-olds), using government CPS microdata across eight specifications rather than a one-time survey, and finds no AI-exposure-linked unemployment spike in summer 2026. Reliability 4 clears the downgrade threshold; evidenceStrength (4 -- rigorous multi-specification CPS analysis, but a pre-peer-review working paper and an 'early test' by the authors' own framing) stays below the supporting trail's best (5, Stanford's ADP difference-in-differences), so per rubric 4e's non-stacking rule this does not add to the -1 downgrade already applied from the three existing Federal Reserve/Census contradictions; evidenceScore arithmetic is unchanged at 4."
         }
       ],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-09-01",
       "stale": false,
@@ -2248,7 +2248,7 @@
     {
       "id": "product-squads-replace-project-teams",
       "title": "Product-Oriented Cross-Functional Squads Replace Project-Based IT Delivery",
-      "summary": "IT organizations are moving away from project-based delivery teams toward lean, product-oriented, cross-functional squads aligned to value streams rather than time-boxed projects. Deloitte's 2025 Tech Executive Survey of 622 US technology leaders found 57% of respondents already transitioning from project-based teams to this squad model, with \"forward-deployed engineers\" embedded directly alongside product teams rather than sitting in a separate delivery organization [e:deloitte-insights-2025-12-09].\n\nBCG's 2026 operating-model research reinforces the same structural direction: most organizations that deploy copilots and bots without redesigning the underlying \"operating system of work\" fail to capture value at scale (BCG cites 60% still stuck at this stage), whereas organizations that redesign end-to-end processes around agentic workflows report substantially better outcomes. BCG's own client examples cite up to a three-fold productivity increase and 60%+ cost reduction for \"early agentic\" redesigns, though the number and rigor of underlying case studies is not disclosed [e:bcg-2026-01-01].\n\nA third independent-institution corroboration, newly added this run, sharpens who is doing this restructuring and why it reaches Product Management specifically: McKinsey's October 2026 people-and-organization research (State of AI Global Survey, n=1,719; 700+ executive interviews) finds the companies furthest along in AI reinvention organize teams around end-to-end products and customer journeys rather than functional silos, with one illustrative product-development function shrinking from pods of 8-10 to hybrid teams of 4-6 people supported by agents [e:mckinsey-company-2026-10-05]. The same research underscores how uneven this remains: 80% of respondents report improved individual productivity, but only 37% report positive EBIT impact and just 6% qualify as AI high performers, while 70% feel personally ready for AI versus only 27% who say their organization is structurally ready [e:mckinsey-company-2026-10-05].\n\nTogether, a large methodologically-disclosed executive survey (Deloitte), operating-model guidance citing undisclosed client results (BCG), and a second independent survey-plus-interview program (McKinsey) now agree: the unit of IT organization design is moving from the project to the persistent, cross-functional product/value-stream squad, with Product Management as the discipline most directly reshaped by the smaller, agent-supported team model. All three sources remain within the top-tier-consulting source tier, so corroboration breadth stays capped at 3 despite three independent institutions now agreeing.",
+      "summary": "IT organizations are moving away from project-based delivery teams toward lean, product-oriented, cross-functional squads aligned to value streams rather than time-boxed projects. Deloitte's 2025 Tech Executive Survey of 622 US technology leaders found 57% of respondents already transitioning from project-based teams to this squad model, with \"forward-deployed engineers\" embedded directly alongside product teams rather than sitting in a separate delivery organization [e:deloitte-insights-2025-12-09].\n\nBCG's 2026 operating-model research reinforces the same structural direction: most organizations that deploy copilots and bots without redesigning the underlying \"operating system of work\" fail to capture value at scale (BCG cites 60% still stuck at this stage), whereas organizations that redesign end-to-end processes around agentic workflows report substantially better outcomes. BCG's own client examples cite up to a three-fold productivity increase and 60%+ cost reduction for \"early agentic\" redesigns, though the number and rigor of underlying case studies is not disclosed [e:bcg-2026-01-01].\n\nTwo independent McKinsey survey programs sharpen who is doing this restructuring and why it reaches Product Management specifically. McKinsey's October 2026 people-and-organization research (State of AI Global Survey, n=1,719; 700+ executive interviews) finds the companies furthest along in AI reinvention organize teams around end-to-end products and customer journeys rather than functional silos, with one illustrative product-development function shrinking from pods of 8-10 people to hybrid teams of 4-6 people supported by agents [e:mckinsey-company-2026-10-05]. A second, newly added McKinsey study -- a Q2 2026 survey of 334 product and engineering leaders, 173 at director level or above -- quantifies the role-level consequence directly: at organizations where more than a quarter of teams achieved 2x+ productivity gains from AI, product managers' time on execution work fell 24%, versus an 18% fall in time on strategic work -- the opposite skew from developers at the same organizations, whose execution time fell 19% against just 6% for strategic work, consistent with agents absorbing delivery/coordination tasks while both roles shift, unevenly, toward direction-setting [e:mckinsey-company-2026-08-21]. The October survey context underscores how uneven this remains overall: 80% of respondents report improved individual productivity, but only 37% report positive EBIT impact and just 6% qualify as 'AI high performers,' while 70% feel personally ready for AI versus only 27% who say their organization is structurally ready.\n\nTogether, a large methodologically-disclosed executive survey (Deloitte), operating-model guidance citing undisclosed client results (BCG), and two independent McKinsey survey programs now agree: the unit of IT organization design is moving from the project to the persistent, cross-functional product/value-stream squad, with Product Management as the discipline most directly reshaped by the smaller, agent-supported team model. All sources remain within the top-tier-consulting source tier, so corroboration breadth stays capped at 3 despite three independent institutions now agreeing.",
       "maturity": "Growing Adoption",
       "evidenceScore": 3,
       "roleTags": [
@@ -2259,7 +2259,8 @@
       ],
       "dimensionTags": [
         "Team Structure & Span of Control",
-        "Operating Model & Governance"
+        "Operating Model & Governance",
+        "Role Redesign/Job Architecture"
       ],
       "evidence": [
         {
@@ -2294,18 +2295,29 @@
           "institution": "McKinsey & Company",
           "studyId": "mckinsey-company-2026-10-05",
           "peerReviewed": null
+        },
+        {
+          "sourceName": "McKinsey & Company",
+          "sourceTier": "top_tier_consulting",
+          "reliabilityScore": 3,
+          "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle",
+          "publishedDate": "2026-08-21",
+          "whatItShows": "Survey of 334 product and engineering leaders (173 at director level or above), fielded Q2 2026: at organizations where more than a quarter of teams achieved 2x+ AI-driven productivity gains ('top accelerators'), product managers' time on execution work fell 24% versus an 18% fall in strategic-work time; developers at the same organizations saw the opposite skew (19% execution-time reduction vs. only 6% strategic-time reduction). Quantifies the product-manager-specific role-redesign consequence of the same agentic-teaming shift this opportunity tracks.",
+          "institution": "McKinsey & Company",
+          "studyId": "mckinsey-company-2026-08-21",
+          "peerReviewed": null
         }
       ],
       "firstSeen": "2026-07-08",
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-12-07",
       "status": "active",
-      "shortSummary": "IT organizations are shifting from project-based delivery teams to lean, cross-functional product squads aligned to value streams — Deloitte finds 57% of organizations already making this transition, and McKinsey's October 2026 research adds a second independent survey finding the furthest-along adopters organize around end-to-end products with smaller, agent-supported teams (one case: pods of 8-10 shrinking to 4-6). BCG's operating-model research reinforces that redesigning workflows around agentic AI, not just layering AI onto existing structures, is what captures value at scale.",
+      "shortSummary": "IT organizations are shifting from project-based delivery teams to lean, cross-functional product squads aligned to value streams -- Deloitte finds 57% of organizations already making this transition. Two independent McKinsey surveys corroborate from the Product Management angle: one finds product-development pods of 8-10 shrinking to 4-6 people with agents handling execution, and a second (n=334) finds product managers' execution-work time fell 24% versus an 18% fall in strategic-work time at the fastest-accelerating organizations.",
       "evidenceStrength": 3,
       "evidenceStrengthRationale": "Best: Deloitte 622-leader survey and McKinsey's 1,719-respondent State of AI survey, both disclosed-sample multi-firm surveys (strength 3). BCG entry is an operating-model POV citing undisclosed clients.",
       "corroborationBreadth": 3,
       "breadthBasis": {
         "independentInstitutions": 3,
-        "distinctStudies": 3,
+        "distinctStudies": 4,
         "tiersRepresented": 1
       },
       "previousEvidenceScore": 3,
@@ -2340,6 +2352,20 @@
           "unit": "%",
           "population": "McKinsey State of AI Global Survey, n=1,719, May-June 2026",
           "studyId": "mckinsey-company-2026-10-05"
+        },
+        {
+          "name": "PM execution-work time reduction (top-accelerating orgs)",
+          "value": 24,
+          "unit": "%",
+          "population": "334 product and engineering leaders, Q2 2026",
+          "studyId": "mckinsey-company-2026-08-21"
+        },
+        {
+          "name": "PM strategic-work time reduction (top-accelerating orgs)",
+          "value": 18,
+          "unit": "%",
+          "population": "334 product and engineering leaders, Q2 2026",
+          "studyId": "mckinsey-company-2026-08-21"
         }
       ]
     },
@@ -2667,7 +2693,7 @@
       "previousEvidenceScore": 3,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Large Enterprise",
       "newestEvidenceDate": "2026-10-02",
       "stale": false,
@@ -3294,7 +3320,7 @@
       "previousEvidenceScore": 4,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-07-01",
       "stale": false,
@@ -3322,10 +3348,10 @@
     {
       "id": "ai-skills-wage-premium-it-developers",
       "title": "AI Skills Command Steep Wage Premiums for Top-Tier IT Developers, While Substituting for Routine IT Operations Skills",
-      "shortSummary": "A Wharton study finds AI skills carry an 18.5% wage premium for top-decile IT developers, versus just 5.1% for less-skilled developers. A new causal hiring experiment (1,725 recruiters, 3 countries) finds listing AI skills raises software-engineer interview odds by 8-15 percentage points, and PwC's global job-postings barometer finds the AI-skills wage premium has climbed to 62% in 2026 from 25% in 2024 -- though it is highly stratified by role and sector.",
-      "summary": "A paper presented at the 2026 AI and the Future of Work Conference (Nath, Yeo, Bharadwaj, and Bharadwaj) uses transformer-based text analysis of IT job postings to measure how AI skills price against traditional IT skills in the labor market. The central finding is sharp, uneven complementarity: workers at the 90th percentile of IT-development skill earn an 18.5% wage premium from AI expertise, compared with just 5.1% for developers with lower development skill [e:wharton-2026-02-06]. The pattern reverses for IT operations skills: AI substitutes for routine IT-operations expertise rather than complementing it, though operational expertise still yields positive wage returns when paired with high AI and development skill jointly. A related Wharton-affiliated study corroborates the underlying mechanism from a labor-economics angle: workers using newer technology (AI tools, cloud systems) earn roughly 6% more than those on older stacks, and women are underrepresented in the roles that touch these newer technologies, widening the tech-sector gender pay gap [e:wharton-2025-12-02].\n\nA January 2026 causal hiring experiment (Stephany, Teutloff & Leone; preprint, reliability capped per rubric) sharpens the mechanism with randomized evidence rather than observational wage data: in a paired-conjoint survey of 1,725 recruiters across the UK, US, and Germany evaluating synthetic candidate resumes, listing AI skills raised interview-invitation probability by 8-15 percentage points for software engineering candidates among the three occupations tested, and partially offset age- and education-related hiring disadvantages [e:arxiv-2601-13286] -- independent, randomized confirmation that the premium Wharton documents in realized wages also operates earlier, at the hiring-selection stage.\n\nPwC's 2026 Global AI Jobs Barometer (1B+ job postings, 27 countries) corroborates the premium's direction and scale from the opposite end of the data spectrum -- global labor-market pricing rather than a single-country academic sample: the average wage premium for AI-skilled workers rose to 62% in 2026, up from 57% in 2025 and 25% in 2024, though the premium is sharply stratified by role, reaching roughly 200% for dedicated AI-developer roles in some sectors versus about 67% for general AI-user roles [e:pwc-2026-07-31].\n\nFor workforce planning and compensation design, the combined trail -- a causal hiring experiment, a global job-postings series, and the original Wharton wage-linkage study, now spanning three independent institutions and three source tiers -- makes this among the best-corroborated findings in the catalog on the skills-premium side of AI's effect on IT staffing, and a specific, quantified counterpoint to any assumption that 'AI skills' function as a single, uniformly-valued credential across the IT organization.",
+      "shortSummary": "A Wharton study finds AI skills carry an 18.5% wage premium for top-decile IT developers, versus just 5.1% for less-skilled developers. A causal hiring experiment (1,725 recruiters, 3 countries) finds listing AI skills raises software-engineer interview odds by 8-15 percentage points, and PwC's global job-postings barometer finds the AI-skills wage premium climbed to 62% in 2026 from 25% in 2024. This run's red-team pass added a Fed/NBER finding (Ahn & Carollo) that wage- and hours-growth effects tied to AI exposure and adoption weakened sharply after LLMs arrived, pulling the score from 5 to 4.",
+      "summary": "A paper presented at the 2026 AI and the Future of Work Conference (Nath, Yeo, Bharadwaj, and Bharadwaj) uses transformer-based text analysis of IT job postings to measure how AI skills price against traditional IT skills in the labor market. The central finding is sharp, uneven complementarity: workers at the 90th percentile of IT-development skill earn an 18.5% wage premium from AI expertise, compared with just 5.1% for developers with lower development skill [e:wharton-2026-02-06]. The pattern reverses for IT operations skills: AI substitutes for routine IT-operations expertise rather than complementing it, though operational expertise still yields positive wage returns when paired with high AI and development skill jointly. A related Wharton-affiliated study corroborates the underlying mechanism from a labor-economics angle: workers using newer technology (AI tools, cloud systems) earn roughly 6% more than those on older stacks, and women are underrepresented in the roles that touch these newer technologies, widening the tech-sector gender pay gap [e:wharton-2025-12-02].\n\nA January 2026 causal hiring experiment (Stephany, Teutloff & Leone; preprint, reliability capped per rubric) sharpens the mechanism with randomized evidence rather than observational wage data: in a paired-conjoint survey of 1,725 recruiters across the UK, US, and Germany evaluating synthetic candidate resumes, listing AI skills raised interview-invitation probability by 8-15 percentage points for software engineering candidates among the three occupations tested, and partially offset age- and education-related hiring disadvantages [e:arxiv-2601-13286] -- independent, randomized confirmation that the premium Wharton documents in realized wages also operates earlier, at the hiring-selection stage.\n\nPwC's 2026 Global AI Jobs Barometer (1B+ job postings, 27 countries) corroborates the premium's direction and scale from the opposite end of the data spectrum -- global labor-market pricing rather than a single-country academic sample: the average wage premium for AI-skilled workers rose to 62% in 2026, up from 57% in 2025 and 25% in 2024, though the premium is sharply stratified by role, reaching roughly 200% for dedicated AI-developer roles in some sectors versus about 67% for general AI-user roles [e:pwc-2026-07-31].\n\nThis run's red-team pass surfaced a genuine complication rather than a clean survival. A Federal Reserve Bank of San Francisco posting of Ahn & Carollo's \"Artificial Intelligence and Labor Market Reallocation\" (November 2026), combining CPS and JOLTS data with AI exposure/adoption measures, finds that before LLMs arrived, AI exposure and adoption were linked to higher nominal wage growth (and AI exposure to longer hours), but these wage- and hours-growth effects weakened sharply after LLMs were introduced, alongside rising dispersion in job-finding prospects since 2023 [e:federal-reserve-bank-of-san-francisco-2026-11-17]. This is a broader occupational-exposure finding rather than a resume-level AI-skills-premium measure, and it does not overturn the trail's combined signal -- a causal hiring experiment, a global job-postings series, and two Wharton studies, spanning three institutions and three tiers -- but it does show the premium's underlying labor-demand dynamics softening even as job-posting-level premiums (PwC) kept climbing, a genuine tension this catalog will keep tracking. Because the contradiction clears reliability ≥ 3 with evidenceStrength (4) below the trail's best (5), the §4e downgrade moves evidenceScore from 5 to 4 this run.",
       "maturity": "Growing Adoption",
-      "evidenceScore": 5,
+      "evidenceScore": 4,
       "roleTags": [
         "Software Engineering",
         "IT Operations/SRE",
@@ -3382,7 +3408,7 @@
         }
       ],
       "firstSeen": "2026-07-14",
-      "lastUpdated": "2026-10-05",
+      "lastUpdated": "2026-12-07",
       "status": "active",
       "evidenceStrength": 5,
       "evidenceStrengthRationale": "Best: Stephany/Teutloff/Leone conjoint hiring experiment -- a randomized, causal design per rubric 4a's explicit RCT descriptor, even though reliability is capped at 3 as an unreviewed preprint.",
@@ -3392,10 +3418,24 @@
         "distinctStudies": 4,
         "tiersRepresented": 3
       },
-      "previousEvidenceScore": 3,
-      "contested": false,
-      "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "previousEvidenceScore": 5,
+      "contested": true,
+      "contradictingEvidence": [
+        {
+          "sourceName": "Federal Reserve Bank of San Francisco (Ahn & Carollo, \"Artificial Intelligence and Labor Market Reallocation\")",
+          "institution": "Federal Reserve Bank of San Francisco",
+          "sourceTier": "government_intergovernmental",
+          "reliabilityScore": 5,
+          "evidenceStrength": 4,
+          "studyId": "federal-reserve-bank-of-san-francisco-2026-11-17",
+          "peerReviewed": null,
+          "url": "https://www.frbsf.org/research-and-insights/publications/board-of-governors/2026/11/artificial-intelligence-labor-market-reallocation/",
+          "publishedDate": "2026-11-17",
+          "whatItShows": "Ahn & Carollo combine CPS and JOLTS data with AI exposure/adoption measures (OpenAI, Lightcast) to show that before LLMs arrived, both AI exposure and AI adoption were associated with higher nominal wage growth (AI exposure also with longer hours worked), but these wage- and hours-growth effects weakened sharply after LLMs were introduced, alongside markedly rising dispersion in individual job-finding prospects since 2023 -- evidence that labor demand for highly AI-exposed/adopting workers has softened, not strengthened, as agentic/LLM tools matured.",
+          "contradicts": "This is a broader occupational AI-exposure/adoption wage-growth finding, not a resume-level 'AI skills' premium measure, but it directly complicates this opportunity's growing-premium thesis: the wage- and hours-growth benefit tied to AI exposure/adoption weakened after LLMs arrived, in tension with PwC's finding (same trail) that the job-postings AI-skills wage premium kept climbing (25% to 57% to 62%) over the same 2024-2026 window. Reliability 5 clears the §4e threshold; evidenceStrength (4, a pre/post-LLM comparison on real CPS/JOLTS panel data) is below this trail's best (5, the Stephany/Teutloff/Leone RCT), so the downgrade is -1."
+        }
+      ],
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-07-31",
       "stale": false,
@@ -3507,7 +3547,7 @@
       "previousEvidenceScore": 3,
       "contested": false,
       "contradictingEvidence": [],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-11-10",
       "stale": false,
@@ -3809,7 +3849,7 @@
           "contradicts": "Complicates the 'redeploy, don't eliminate' mechanism this opportunity documents as already working smoothly -- a rehiring forecast implies some cuts attributed to AI were overcorrections requiring reversal, not clean redeployment. Reliability does not clear the >=3 downgrade threshold (a forecast without a disclosed survey methodology in available reporting, not itself a measured result), so this is recorded as contested rather than score-moving per rubric section 4e."
         }
       ],
-      "lastRedTeamedDate": "2026-11-23",
+      "lastRedTeamedDate": "2026-12-07",
       "companySize": "Cross-size / Unspecified",
       "newestEvidenceDate": "2026-11-05",
       "stale": false,
